@@ -1,2 +1,145 @@
-<?xml version='1.0' encoding='utf-8'?>
-<ui version="4.0"><class>MainWindow</class><widget class="QMainWindow" name="MainWindow"><widget class="QWidget" name="centralwidget"><widget class="QGraphicsView" name="graphicsView" /></widget><widget class="QMenuBar" name="menubar"><widget class="QMenu" name="menu0"><property name="title"><string>Energia</string></property><addaction name="actionadicionar_gerador" /><addaction name="actionadicionar_consumidor" /><addaction name="actionver_consumo_total" /></widget><addaction name="menu0" /><widget class="QMenu" name="menu1"><property name="title"><string>Água</string></property><addaction name="actiongerador" /><addaction name="actionconsumidor" /><addaction name="actionver_consumo_total_2" /><addaction name="actionvolume" /></widget><addaction name="menu1" /><widget class="QMenu" name="menu2"><property name="title"><string>Animais</string></property><addaction name="actionminhocas" /><addaction name="actiontenebrios" /><addaction name="actiontilapias" /></widget><addaction name="menu2" /><widget class="QMenu" name="menu3"><property name="title"><string>Plantação</string></property><addaction name="actionfungos" /><addaction name="actionhortali_as" /></widget><addaction name="menu3" /><widget class="QMenu" name="menu4"><property name="title"><string>Conexões</string></property><addaction name="actionliga_ao_2" /><addaction name="actionremover_ligacao" /></widget><addaction name="menu4" /></widget><widget class="QStatusBar" name="statusbar" /><action name="actionadicionar_gerador"><property name="text"><string>Gerador</string></property></action><action name="actionadicionar_consumidor"><property name="text"><string>Consumidor</string></property></action><action name="actionver_consumo_total"><property name="text"><string>Balanço</string></property></action><action name="actiongerador"><property name="text"><string>Fonte</string></property></action><action name="actionconsumidor"><property name="text"><string>Consumidor</string></property></action><action name="actionver_consumo_total_2"><property name="text"><string>Balanço</string></property></action><action name="actionvolume"><property name="text"><string>Estoque</string></property></action><action name="actionminhocas"><property name="text"><string>Minhocas</string></property></action><action name="actiontenebrios"><property name="text"><string>Tenébrios</string></property></action><action name="actiontilapias"><property name="text"><string>Tilápias</string></property></action><action name="actionfungos"><property name="text"><string>Fungos</string></property></action><action name="actionhortali_as"><property name="text"><string>Hortaliças</string></property></action><action name="actionliga_ao_2"><property name="text"><string>Ligação</string></property></action><action name="actionremover_ligacao"><property name="text"><string>Remover ligação</string></property></action></widget><resources /><connections /></ui>
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>785</width>
+    <height>491</height>
+   </rect>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QGraphicsView" name="graphicsView">
+    <property name="geometry">
+     <rect>
+      <x>-10</x>
+      <y>0</y>
+      <width>811</width>
+      <height>521</height>
+     </rect>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <widget class="QMenu" name="menu0">
+    <property name="title">
+     <string>Energia</string>
+    </property>
+    <addaction name="actionadicionar_gerador"/>
+    <addaction name="actionadicionar_consumidor"/>
+    <addaction name="actionver_consumo_total"/>
+   </widget>
+   <widget class="QMenu" name="menu1">
+    <property name="title">
+     <string>Água</string>
+    </property>
+    <addaction name="actiongerador"/>
+    <addaction name="actionconsumidor"/>
+    <addaction name="actionver_consumo_total_2"/>
+    <addaction name="actionvolume"/>
+   </widget>
+   <widget class="QMenu" name="menu2">
+    <property name="title">
+     <string>Animais</string>
+    </property>
+    <addaction name="actionminhocas"/>
+    <addaction name="actiontenebrios"/>
+    <addaction name="actiontilapias"/>
+   </widget>
+   <widget class="QMenu" name="menu3">
+    <property name="title">
+     <string>Plantação</string>
+    </property>
+    <addaction name="actionfungos"/>
+    <addaction name="actionhortali_as"/>
+   </widget>
+   <widget class="QMenu" name="menu4">
+    <property name="title">
+     <string>Conexões</string>
+    </property>
+    <addaction name="actionliga_ao_2"/>
+    <addaction name="actionremover_ligacao"/>
+   </widget>
+   <addaction name="menu0"/>
+   <addaction name="menu1"/>
+   <addaction name="menu2"/>
+   <addaction name="menu3"/>
+   <addaction name="menu4"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionadicionar_gerador">
+   <property name="text">
+    <string>Gerador</string>
+   </property>
+  </action>
+  <action name="actionadicionar_consumidor">
+   <property name="text">
+    <string>Consumidor</string>
+   </property>
+  </action>
+  <action name="actionver_consumo_total">
+   <property name="text">
+    <string>Balanço</string>
+   </property>
+  </action>
+  <action name="actiongerador">
+   <property name="text">
+    <string>Fonte</string>
+   </property>
+  </action>
+  <action name="actionconsumidor">
+   <property name="text">
+    <string>Consumidor</string>
+   </property>
+  </action>
+  <action name="actionver_consumo_total_2">
+   <property name="text">
+    <string>Balanço</string>
+   </property>
+  </action>
+  <action name="actionvolume">
+   <property name="text">
+    <string>Estoque</string>
+   </property>
+  </action>
+  <action name="actionminhocas">
+   <property name="text">
+    <string>Minhocas</string>
+   </property>
+  </action>
+  <action name="actiontenebrios">
+   <property name="text">
+    <string>Tenébrios</string>
+   </property>
+  </action>
+  <action name="actiontilapias">
+   <property name="text">
+    <string>Tilápias</string>
+   </property>
+  </action>
+  <action name="actionfungos">
+   <property name="text">
+    <string>Fungos</string>
+   </property>
+  </action>
+  <action name="actionhortali_as">
+   <property name="text">
+    <string>Hortaliças</string>
+   </property>
+  </action>
+  <action name="actionliga_ao_2">
+   <property name="text">
+    <string>Ligação</string>
+   </property>
+  </action>
+  <action name="actionremover_ligacao">
+   <property name="text">
+    <string>Remover ligação</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

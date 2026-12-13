@@ -1,0 +1,10 @@
+# Additional clean files
+cmake_minimum_required(VERSION 3.16)
+
+if("${CONFIG}" STREQUAL "" OR "${CONFIG}" STREQUAL "")
+  file(REMOVE_RECURSE
+  "BaseSubterranea_autogen"
+  "CMakeFiles/BaseSubterranea_autogen.dir/AutogenUsed.txt"
+  "CMakeFiles/BaseSubterranea_autogen.dir/ParseCache.txt"
+  )
+endif()
