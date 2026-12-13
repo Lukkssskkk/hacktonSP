@@ -1,0 +1,4 @@
+#ifndef INSTALLATION_H
+#define INSTALLATION_H
+
+#endif // INSTALLATION_H

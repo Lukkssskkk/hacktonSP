@@ -1,3 +1,3 @@
-set(__QT_DEPLOY_TARGETS "untitled")
-set(__QT_DEPLOY_TARGET_untitled_FILE "/home/lucas/untitled/build/Desktop_Debug/untitled")
-set(__QT_DEPLOY_TARGET_untitled_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGETS "BaseSubterranea")
+set(__QT_DEPLOY_TARGET_BaseSubterranea_FILE "/home/lucas/untitled/build/Desktop_Debug/BaseSubterranea")
+set(__QT_DEPLOY_TARGET_BaseSubterranea_TYPE EXECUTABLE)

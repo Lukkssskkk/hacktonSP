@@ -1,14 +1,12 @@
 # ninja log v7
-50	338	1797159165915636652	untitled_pt_BR.qm	ad0b7dd192b9b288
-50	338	1797159165915636652	/home/lucas/untitled/build/Desktop_Debug/untitled_pt_BR.qm	ad0b7dd192b9b288
-51	965	1797159166518538585	untitled_autogen/timestamp	5e0ea87ba4cbea13
-51	965	1797159166518538585	untitled_autogen/mocs_compilation.cpp	5e0ea87ba4cbea13
-51	965	1797159166518538585	/home/lucas/untitled/build/Desktop_Debug/untitled_autogen/timestamp	5e0ea87ba4cbea13
-51	965	1797159166518538585	/home/lucas/untitled/build/Desktop_Debug/untitled_autogen/mocs_compilation.cpp	5e0ea87ba4cbea13
-969	1021	1797159166599538590	.qt/rcc/qrc_untitled_translations.cpp	77a910e7f76b21c8
-969	1021	1797159166599538590	/home/lucas/untitled/build/Desktop_Debug/.qt/rcc/qrc_untitled_translations.cpp	77a910e7f76b21c8
-1023	1113	1797159166604216396	CMakeFiles/untitled.dir/build/Desktop_Debug/.qt/rcc/qrc_untitled_translations.cpp.o	6538a57d5095beb9
-1021	9226	1797159166602656019	CMakeFiles/untitled.dir/main.cpp.o	6b3e7c3b24d04947
-1022	9229	1797159166603902293	CMakeFiles/untitled.dir/mainwindow.cpp.o	e30b7263008ea122
-1021	10374	1797159166601538590	CMakeFiles/untitled.dir/untitled_autogen/mocs_compilation.cpp.o	304680a987c6c3f8
-10375	11105	1797159175955539238	untitled	d93199e1a6770d00
+4	576	1797186458866459180	BaseSubterranea_autogen/timestamp	3d86da08048b7b67
+4	576	1797186458866459180	BaseSubterranea_autogen/mocs_compilation.cpp	3d86da08048b7b67
+4	576	1797186458866459180	/home/lucas/untitled/build/Desktop_Debug/BaseSubterranea_autogen/timestamp	3d86da08048b7b67
+4	576	1797186458866459180	/home/lucas/untitled/build/Desktop_Debug/BaseSubterranea_autogen/mocs_compilation.cpp	3d86da08048b7b67
+581	11596	1797186458893511840	CMakeFiles/BaseSubterranea.dir/graphics/connection.cpp.o	19eb7bd8ce008062
+581	11605	1797186458894781805	CMakeFiles/BaseSubterranea.dir/simulation/simulation.cpp.o	13068a1d9c79c917
+579	12738	1797186458891507939	CMakeFiles/BaseSubterranea.dir/main.cpp.o	7480b1195ebee172
+578	12874	1797186458890505989	CMakeFiles/BaseSubterranea.dir/BaseSubterranea_autogen/mocs_compilation.cpp.o	f0dd16cbf35f3da3
+580	13439	1797186458892509890	CMakeFiles/BaseSubterranea.dir/graphics/mindmapnode.cpp.o	95598a803622007e
+579	14676	1797186458892484327	CMakeFiles/BaseSubterranea.dir/mainwindow.cpp.o	b528ef4856dd35b5
+14676	15208	1797186472988350946	BaseSubterranea	15b6e3e28b7e56fa
