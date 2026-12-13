@@ -7,6 +7,7 @@
 #include <cmath>
 #include "../design.h"
 #include <QColor>
+#include <QPolygonF>
 
 Connection::Connection(MindMapNode *origem,
                        MindMapNode *destino, ResourceType resource)

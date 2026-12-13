@@ -10,6 +10,7 @@
 #include <QGraphicsSceneMouseEvent>
 #include <QInputDialog>
 #include <QLineEdit>
+#include <QStringList>
 
 MindMapNode::MindMapNode(const QString &title,
                          const QColor &color,

@@ -28,12 +28,13 @@ MainWindow::MainWindow(QWidget *parent)
     ui->graphicsView->setRenderHint(QPainter::Antialiasing);
     ui->graphicsView->setDragMode(QGraphicsView::RubberBandDrag);
     ui->graphicsView->setTransformationAnchor(QGraphicsView::AnchorUnderMouse);
-    ui->graphicsView->setBackgroundBrush(Design::background());
-
+    ui->graphicsView->setBackgroundBrush(
+        Design::backgroundBrush()
+        );
     setWindowTitle("Base subterrânea — painel de planejamento");
     statusBar()->showMessage(
         "Selecione uma categoria no menu para adicionar um bloco. "
-        "Use Energia > Ligação para conectar dois blocos."
+        "Use Conexões > Ligação para conectar dois blocos."
     );
     //UI
     connect(ui->actionliga_ao_2, &QAction::triggered, this, [this] {
@@ -109,6 +110,7 @@ MainWindow::MainWindow(QWidget *parent)
 
 MainWindow::~MainWindow()
 {
+    scene->clear();
     delete ui;
 }
 
