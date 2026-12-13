@@ -175,9 +175,3 @@ hacktonSP/
 - [ ] Limites de capacidade dos estoques.
 - [ ] Gráficos históricos de produção e consumo.
 - [ ] Testes automatizados e validação multiplataforma.
-
-## Limitações
-
-Este é um protótipo educacional e conceitual. Os parâmetros são configuráveis e não constituem um modelo biológico ou de engenharia validado. A simulação disponibiliza a produção no dia seguinte e prioriza instalações pela ordem de criação. O projeto não deve ser utilizado como especificação de construção ou garantia de segurança de um abrigo real.
-
-As instruções de compilação foram elaboradas a partir da configuração CMake do projeto; a execução em Linux, Windows e macOS ainda precisa ser validada.
