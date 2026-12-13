@@ -42,10 +42,6 @@ private:
     void handleNodeClicked(MindMapNode *node);
     void createConnection(MindMapNode *a, MindMapNode *b);
     void deleteConnection();
-    void showNotImplemented(const QString &feature);
-    //void showallthings();
-    //void showwaterconsume();
-    //void showvolume();
 
 private slots:
     void toggleConnectionMode(bool enabled);

@@ -1,0 +1,15 @@
+# ninja log v7
+3	2618	1797192135164275589	BaseSubterranea_autogen/timestamp	3d86da08048b7b67
+3	2618	1797192135164275589	BaseSubterranea_autogen/mocs_compilation.cpp	3d86da08048b7b67
+3	2618	1797192135164275589	/home/lucas/untitled/build/Desktop_Debug/BaseSubterranea_autogen/timestamp	3d86da08048b7b67
+3	2618	1797192135164275589	/home/lucas/untitled/build/Desktop_Debug/BaseSubterranea_autogen/mocs_compilation.cpp	3d86da08048b7b67
+2627	2816	1797192135419284263	BaseSubterranea_autogen/EWIEGA46WW/qrc_resources.cpp	b2716806c7215c07
+2627	2816	1797192135419284263	/home/lucas/untitled/build/Desktop_Debug/BaseSubterranea_autogen/EWIEGA46WW/qrc_resources.cpp	b2716806c7215c07
+2821	31284	1797192135441285011	CMakeFiles/BaseSubterranea.dir/main.cpp.o	7480b1195ebee172
+31284	31547	1797192163904232359	CMakeFiles/BaseSubterranea.dir/BaseSubterranea_autogen/EWIEGA46WW/qrc_resources.cpp.o	934e637d81f7d6a5
+2831	32290	1797192135451285351	CMakeFiles/BaseSubterranea.dir/simulation/simulation.cpp.o	13068a1d9c79c917
+2824	32462	1797192135444285114	CMakeFiles/BaseSubterranea.dir/graphics/mindmapnode.cpp.o	95598a803622007e
+2828	32827	1797192135448285249	CMakeFiles/BaseSubterranea.dir/graphics/connection.cpp.o	19eb7bd8ce008062
+2817	33346	1797192135437284875	CMakeFiles/BaseSubterranea.dir/BaseSubterranea_autogen/mocs_compilation.cpp.o	f0dd16cbf35f3da3
+2822	34457	1797192135442285045	CMakeFiles/BaseSubterranea.dir/mainwindow.cpp.o	b528ef4856dd35b5
+34457	35071	1797192167077335435	BaseSubterranea	c53073238f837ca7

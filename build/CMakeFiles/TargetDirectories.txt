@@ -1,0 +1,5 @@
+/home/lucas/untitled/build/CMakeFiles/BaseSubterranea.dir
+/home/lucas/untitled/build/CMakeFiles/edit_cache.dir
+/home/lucas/untitled/build/CMakeFiles/rebuild_cache.dir
+/home/lucas/untitled/build/CMakeFiles/BaseSubterranea_autogen_timestamp_deps.dir
+/home/lucas/untitled/build/CMakeFiles/BaseSubterranea_autogen.dir

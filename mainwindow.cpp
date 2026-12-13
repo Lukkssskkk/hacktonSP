@@ -203,15 +203,6 @@ void MainWindow::createConnection(MindMapNode *a, MindMapNode *b)
     statusBar()->showMessage("Ligação criada.",3000);
 }
 
-void MainWindow::showNotImplemented(const QString &feature)
-{
-    QMessageBox::information(
-        this,
-        "Recurso em desenvolvimento",
-        feature + " será implementado em uma próxima etapa."
-    );
-}
-
 void MainWindow::showBalance(ResourceType type){
     QString unit=resourceUnit(type);
     QMessageBox::information(this,resourceName(type),QString("Produção: %1 %4\nConsumo: %2 %4\nSaldo: %3 %4").arg(simulation.calculateProduction(type)).arg(simulation.calculateConsumption(type)).arg(simulation.calculateBalance(type)).arg(unit));
