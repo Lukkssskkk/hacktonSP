@@ -1,0 +1,14 @@
+# ninja log v7
+50	338	1797159165915636652	untitled_pt_BR.qm	ad0b7dd192b9b288
+50	338	1797159165915636652	/home/lucas/untitled/build/Desktop_Debug/untitled_pt_BR.qm	ad0b7dd192b9b288
+51	965	1797159166518538585	untitled_autogen/timestamp	5e0ea87ba4cbea13
+51	965	1797159166518538585	untitled_autogen/mocs_compilation.cpp	5e0ea87ba4cbea13
+51	965	1797159166518538585	/home/lucas/untitled/build/Desktop_Debug/untitled_autogen/timestamp	5e0ea87ba4cbea13
+51	965	1797159166518538585	/home/lucas/untitled/build/Desktop_Debug/untitled_autogen/mocs_compilation.cpp	5e0ea87ba4cbea13
+969	1021	1797159166599538590	.qt/rcc/qrc_untitled_translations.cpp	77a910e7f76b21c8
+969	1021	1797159166599538590	/home/lucas/untitled/build/Desktop_Debug/.qt/rcc/qrc_untitled_translations.cpp	77a910e7f76b21c8
+1023	1113	1797159166604216396	CMakeFiles/untitled.dir/build/Desktop_Debug/.qt/rcc/qrc_untitled_translations.cpp.o	6538a57d5095beb9
+1021	9226	1797159166602656019	CMakeFiles/untitled.dir/main.cpp.o	6b3e7c3b24d04947
+1022	9229	1797159166603902293	CMakeFiles/untitled.dir/mainwindow.cpp.o	e30b7263008ea122
+1021	10374	1797159166601538590	CMakeFiles/untitled.dir/untitled_autogen/mocs_compilation.cpp.o	304680a987c6c3f8
+10375	11105	1797159175955539238	untitled	d93199e1a6770d00

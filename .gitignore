@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Build
 build/
 cmake-build-*/
@@ -21,3 +22,39 @@ cmake-build-*/
 # Sistemas
 .DS_Store
 Thumbs.db
+=======
+# qtcreator generated files
+*.pro.user*
+*.qbs.user*
+CMakeLists.txt.user*
+
+
+# Vim temporary files
+.*.swp
+
+# Visual Studio generated files
+*.ib_pdb_index
+*.idb
+*.ilk
+*.pdb
+*.sln
+*.suo
+*.vcproj
+*vcproj.*.*.user
+*.ncb
+*.sdf
+*.opensdf
+*.vcxproj
+*vcxproj.*
+
+# MinGW generated files
+*.Debug
+*.Release
+
+# Python byte code
+*.pyc
+
+# Binaries
+# --------
+*.dll
+>>>>>>> 9163c60 (Restore project files)
